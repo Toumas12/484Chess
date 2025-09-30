@@ -12,21 +12,21 @@ p {
 
 
 body {
-	font-family: Verdana, Geneva, sans-serif;
-	padding: 2.5% 2.5% 0;
+	font-family: Verdana;
+	padding: 2.5% 2.5% 0 2.5%;
 	background: #1b4332;
 	line-height: 1.5;
 }
 
 h1 {
-	font: 1.6em Verdana, Geneva, sans-serif;
+	font: 1.6em Verdana;
 	margin-bottom: .4em;
 	text-align: center;
 
 }
 
 h2 {
-	font: 1.4em Georgia, "Times New Roman", Times, serif;
+	font: 1.4em Georgia;
 	margin-bottom: .2em;
 }
 
